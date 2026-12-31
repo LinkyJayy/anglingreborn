@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nautilus_shell",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 1
+          },
+          "condition": {
+            "type": "minecraft:damage_source_properties",
+            "predicate": {
+              "source_entity": {
+                "minecraft:entity_type": "minecraft:axolotl"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "random_sequence": "angling:entities/nautilus"
+}

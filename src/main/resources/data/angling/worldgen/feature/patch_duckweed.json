@@ -1,0 +1,12 @@
+{
+  "type": "angling:noise_patch",
+  "to_place": "angling:duckweed",
+  "offset": -2,
+  "octave": 2.0,
+  "threshold": 0.35,
+  "radius": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 6,
+    "max_inclusive": 12
+  }
+}

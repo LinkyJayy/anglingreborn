@@ -1,0 +1,13 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "angling:item/sea_slug_eggs",
+    "tints": [
+      {
+        "type": "angling:block_entity",
+        "key": "Color",
+        "default": 16777215
+      }
+    ]
+  }
+}

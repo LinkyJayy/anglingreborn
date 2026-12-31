@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "cookingtime": 450,
+  "experience": 0.35,
+  "ingredient": "angling:sunfish",
+  "result": {
+    "id": "angling:fried_sunfish"
+  }
+}

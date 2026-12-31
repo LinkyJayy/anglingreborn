@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "angling:papyrus"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "angling:papyrus"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "angling:papyrus",
+        "state": {
+          "age": "2"
+        }
+      }
+    }
+  ],
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "random_sequence": "angling:blocks/papyrus"
+}

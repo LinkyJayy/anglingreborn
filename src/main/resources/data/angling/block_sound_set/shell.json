@@ -1,0 +1,8 @@
+{
+  "pitch": 1.25,
+  "break_sound": "angling:block.shell.break",
+  "fall_sound": "angling:block.shell.fall",
+  "hit_sound": "angling:block.shell.hit",
+  "place_sound": "angling:block.shell.place",
+  "step_sound": "angling:block.shell.step"
+}

@@ -1,0 +1,161 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "angling:wormy_dirt",
+              "condition": "minecraft:tool/can_silk_touch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:dirt",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 1
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:inverted",
+            "term": "minecraft:tool/can_silk_touch"
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "angling:worm",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": 1,
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "angling:wormy_dirt",
+                "state": {
+                  "worms": "1"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 2,
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "angling:wormy_dirt",
+                "state": {
+                  "worms": "2"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 3,
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "angling:wormy_dirt",
+                "state": {
+                  "worms": "3"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:inverted",
+            "term": "minecraft:tool/can_silk_touch"
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "angling:worm",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": 0,
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "angling:wormy_dirt",
+                "state": {
+                  "worms": "1"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 1,
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "angling:wormy_dirt",
+                "state": {
+                  "worms": "2"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 2,
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "angling:wormy_dirt",
+                "state": {
+                  "worms": "3"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          "minecraft:tool/can_silk_touch"
+        ]
+      }
+    }
+  ],
+  "random_sequence": "angling:blocks/wormy_dirt"
+}

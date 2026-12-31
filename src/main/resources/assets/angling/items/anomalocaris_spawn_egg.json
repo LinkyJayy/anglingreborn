@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "angling:item/template_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15447445
+      },
+      {
+        "type": "minecraft:constant",
+        "value": 3355443
+      }
+    ]
+  }
+}

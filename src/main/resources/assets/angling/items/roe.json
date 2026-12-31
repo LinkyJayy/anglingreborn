@@ -1,0 +1,18 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "angling:item/roe",
+    "tints": [
+      {
+        "type": "angling:block_entity",
+        "key": "PrimaryColor",
+        "default": 16777215
+      },
+      {
+        "type": "angling:block_entity",
+        "key": "SecondaryColor",
+        "default": 16777215
+      }
+    ]
+  }
+}

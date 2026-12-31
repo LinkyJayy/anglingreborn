@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:husbandry/fishy_business",
+  "criteria": {
+    "look_at_nautilus": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "angling:nautilus"
+              }
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.husbandry.look_at_nautilus.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "angling:nautilus_bucket"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.husbandry.look_at_nautilus.title"
+    }
+  },
+  "requirements": [
+    [
+      "look_at_nautilus"
+    ]
+  ]
+}

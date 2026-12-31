@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "angling",
+  "version": "${version}",
+  "name": "Angling Mod",
+  "description": "FISH!",
+  "authors": [
+    "EightSidedSquare",
+    "Diansu",
+    "Sillvia"
+  ],
+  "contact": {
+    "homepage": "https://eightsidedsquare.com/"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/angling/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.eightsidedsquare.angling.core.AnglingMod"
+    ],
+    "client": [
+      "com.eightsidedsquare.angling.client.AnglingClient"
+    ]
+  },
+  "mixins": [
+    "angling.mixins.json"
+  ],
+  "accessWidener": "angling.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.17",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*",
+    "geckolib": ">=5.6"
+  }
+}

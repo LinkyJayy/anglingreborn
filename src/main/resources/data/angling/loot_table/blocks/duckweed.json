@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": "minecraft:tool/can_shear",
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "angling:duckweed"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "angling:blocks/duckweed"
+}
