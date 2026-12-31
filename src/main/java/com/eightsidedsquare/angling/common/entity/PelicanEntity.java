@@ -122,7 +122,7 @@ public class PelicanEntity extends Animal implements GeoEntity {
                             .scale(0.5)
                             .add(this.getEyePosition())
                             .subtract(0.0, (double)entity.getBbHeight(), 0.0);
-                        entity.setPosRaw(vec3d.x, vec3d.y, vec3d.z);
+                        entity.setPos(vec3d.x, vec3d.y, vec3d.z);
                         entity.setYBodyRot(this.getYHeadRot());
                         entity.setYRot(this.getYHeadRot());
                         if (entity instanceof Bucketable bucketable) {
@@ -197,6 +197,10 @@ public class PelicanEntity extends Animal implements GeoEntity {
         if (nbt != this.displayedEntityNbt) {
             this.displayedEntityNbt = nbt;
             this.displayedEntity = this.getEntityInBeak().orElse(null);
+            if (this.displayedEntity != null) {
+                // Renderers need an id, which is only assigned to entities that are in a world
+                this.displayedEntity.setId(this.getId());
+            }
         }
 
         return this.displayedEntity;

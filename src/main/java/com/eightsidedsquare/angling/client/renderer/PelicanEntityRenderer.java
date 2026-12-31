@@ -52,7 +52,7 @@ public class PelicanEntityRenderer<R extends LivingEntityRenderState> extends Ba
                 info.model().getBone("beak_bottom").ifPresent(bone -> consumer.accept(bone, (renderInfo, beak, renderTasks) -> {
                     PoseStack poseStack = renderInfo.poseStack();
                     beak.translateAwayFromPivotPoint(poseStack);
-                    poseStack.translate(0.0F, 0.75F, -1.35F);
+                    poseStack.translate(0.0F, 1.3F, -1.06F);
                     poseStack.scale(0.5F, 0.5F, 0.5F);
                     poseStack.rotateDegrees(Axis.YP, 180.0F);
                     this.dispatcher.submit(entityState, renderInfo.cameraState(), 0.0, 0.0, 0.0, poseStack, renderTasks);

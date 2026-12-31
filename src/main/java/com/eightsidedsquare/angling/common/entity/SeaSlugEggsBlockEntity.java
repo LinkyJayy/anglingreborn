@@ -95,7 +95,7 @@ public class SeaSlugEggsBlockEntity extends BlockEntity implements RenderDataBlo
                     entity.setLoveCooldown(3000);
                     entity.setYBodyRot((float)random.nextIntBetweenInclusive(-180, 180));
                     entity.setYHeadRot(entity.yBodyRot);
-                    entity.setPosRaw(
+                    entity.setPos(
                         (double)this.worldPosition.getX() + 0.5, (double)this.worldPosition.getY() + 0.1, (double)this.worldPosition.getZ() + 0.5
                     );
                     entity.setFromBucket(true);

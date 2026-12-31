@@ -90,7 +90,7 @@ public class RoeBlockEntity extends BlockEntity implements RenderDataBlockEntity
                             entity.setPersistenceRequired();
                             entity.setGrowUpTo(this.entityType);
                             entity.setColor(random.nextBoolean() ? this.primaryColor : this.secondaryColor);
-                            entity.setPosRaw(
+                            entity.setPos(
                                 (double)this.worldPosition.getX() + 0.5 + random.nextGaussian() * 0.1,
                                 (double)this.worldPosition.getY() + 0.25,
                                 (double)this.worldPosition.getZ() + 0.5 + random.nextGaussian() * 0.1
