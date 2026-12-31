@@ -1,4 +1,6 @@
 {
   "type": "angling:waterloggable_patch",
-  "to_place": "angling:oysters"
+  "to_place": {
+    "id": "angling:oysters"
+  }
 }

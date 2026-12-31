@@ -1,6 +1,8 @@
 {
   "type": "angling:noise_patch",
-  "to_place": "angling:duckweed",
+  "to_place": {
+    "id": "angling:duckweed"
+  },
   "offset": -2,
   "octave": 2.0,
   "threshold": 0.35,

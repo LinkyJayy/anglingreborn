@@ -1,6 +1,8 @@
 {
   "type": "angling:noise_patch",
-  "to_place": "angling:sargassum",
+  "to_place": {
+    "id": "angling:sargassum"
+  },
   "offset": -3,
   "octave": 2.0,
   "threshold": 0.25,
